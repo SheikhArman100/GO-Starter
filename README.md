@@ -1,4 +1,4 @@
-# Go Authentication Service
+# Go Starter
 
 A modern authentication service built with Go, featuring both traditional email/password authentication and OAuth2 social login capabilities. This service provides secure user management, profile handling, and token-based authentication using JWT, with a focus on security and scalability.
 
